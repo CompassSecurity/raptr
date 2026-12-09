@@ -90,7 +90,7 @@ def render_docx_report(
     Markdown fields are pre-converted to RichText objects before rendering.
     Image references in markdown are converted to InlineImage objects.
     """
-    from docxtpl import DocxTemplate
+    from docform import DocxTemplate
 
     tpl = DocxTemplate(io.BytesIO(template_content))
     docx_context = prepare_docx_context(asdict(context), tpl, image_data)
